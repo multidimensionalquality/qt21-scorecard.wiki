@@ -30,5 +30,13 @@ sudo chmod -R 777 app/logs
 
 ### install and link assets
 ```
-php app/console assets:install --symlink
+php app/console assets:install
+php app/console assets:dump
+```
+
+### disable debug mode
+
+I am sure there is a more "Symfony" like way to do this but until I found it you have to use
+```
+rm web/app_dev.php
 ```
