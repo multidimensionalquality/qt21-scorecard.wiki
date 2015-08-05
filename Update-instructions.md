@@ -28,7 +28,7 @@ sudo chmod -R 777 app/cache
 sudo chmod -R 777 app/logs
 ```
 
-### install and link assets
+### install assets
 ```
 php app/console assets:install
 php app/console assets:dump
