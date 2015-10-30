@@ -6,6 +6,9 @@ git pull origin master
 ```
 
 ### update database schema
+
+This is only necessary when you changed the database schema. I recommend doing a backup of the database before updating the schema, e.g. using mysqldump.
+
 ```
 php app/console doctrine:schema:update --force
 ``` 
