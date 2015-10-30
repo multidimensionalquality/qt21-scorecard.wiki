@@ -34,7 +34,7 @@ sudo chmod -R 777 app/logs
 ### install assets
 ```
 php app/console assets:install
-php app/console assets:dump
+php app/console assetic:dump
 ```
 
 ### disable debug mode
